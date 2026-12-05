@@ -90,7 +90,7 @@ export function getDefaultLanUrl(): string {
   return `ws://${host}:8080`;
 }
 
-const DEFAULT_ONLINE_SERVER_URL = 'wss://cpz-ws-server-production.up.railway.app';
+const DEFAULT_ONLINE_SERVER_URL = 'wss://crosspoint-zero-server.onrender.com';
 
 export function getDefaultOnlineUrl(): string {
   try {
@@ -215,8 +215,13 @@ export class LobbyStateStore {
       const raw = localStorage.getItem(NETWORK_KEY);
       if (raw) {
         const parsed = JSON.parse(raw) as Partial<NetworkSettings>;
+        const savedUrl =
+          parsed.serverUrl &&
+          !parsed.serverUrl.includes('cpz-ws-server-production.up.railway.app')
+            ? parsed.serverUrl
+            : defaultOnline;
         return {
-          serverUrl: parsed.serverUrl || defaultOnline,
+          serverUrl: savedUrl,
           lanUrl: parsed.lanUrl || getDefaultLanUrl(),
           region: parsed.region || 'auto',
         };
