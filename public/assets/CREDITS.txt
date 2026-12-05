@@ -1,0 +1,22 @@
+VOXEL STRIKE — ASSET CREDITS (CC0 1.0 UNIVERSAL / PUBLIC DOMAIN)
+
+All 3D models and PBR textures in public/assets/ are local copies of CC0 1.0 Universal (Public Domain) asset packs:
+
+1. Weapons & Crates:
+   - Kenney Blaster Kit (https://kenney.nl/assets/blaster-kit)
+   - License: CC0 1.0 Universal (Kenney.nl)
+
+2. Characters:
+   - Kenney Blocky Characters (https://kenney.nl/assets/blocky-characters)
+   - License: CC0 1.0 Universal (Kenney.nl)
+
+3. Environment Buildings, Containers & Props:
+   - Kenney City Kit (Industrial) (https://kenney.nl/assets/city-kit-industrial)
+   - Kenney City Kit (Suburban) (https://kenney.nl/assets/city-kit-suburban)
+   - Kenney Retro Urban Kit (https://kenney.nl/assets/retro-urban-kit)
+   - License: CC0 1.0 Universal (Kenney.nl)
+
+4. Seamless PBR Surface Textures (Color, NormalGL, Roughness):
+   - AmbientCG (https://ambientcg.com)
+   - Packs: Asphalt012, Bricks059, Concrete034, Wood049, Metal032, PavingStones138
+   - License: CC0 1.0 Universal (ambientCG.com)

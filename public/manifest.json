@@ -1,0 +1,17 @@
+{
+  "name": "CROSSPOINT:ZERO",
+  "short_name": "CROSSPOINT:ZERO",
+  "description": "CROSSPOINT:ZERO — тактические 3D-сражения на ПК и мобильных устройствах",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#111622",
+  "theme_color": "#111622",
+  "icons": [
+    {
+      "src": "./assets/crosspoint-zero-splash.jpg",
+      "sizes": "512x288",
+      "type": "image/jpeg"
+    }
+  ]
+}

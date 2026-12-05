@@ -1,0 +1,14 @@
+meta:
+  environment: node
+  toolchain:
+    name: npm
+    version: "22"
+
+build:
+  additionalCommands: ""
+  skip: false
+
+run:
+  command: npm --prefix server start
+  containerPort: 8080
+  persistenceMount: /data
